@@ -2,27 +2,6 @@
 
 Entregável 03 da atividade de React. A Prumo é uma loja fictícia de acessórios de mesa, implementada com React, Vite e Tailwind CSS.
 
-**Repositório da entrega:** [MatheusCarvalhon/entregavel-03](https://github.com/MatheusCarvalhon/entregavel-03)
-
-## Como executar
-
-Com Node.js 20.19+ ou 22.12+ e npm:
-
-```bash
-git clone https://github.com/MatheusCarvalhon/entregavel-03.git
-cd entregavel-03
-npm ci
-npm run dev
-```
-
-Abra o endereço mostrado pelo Vite, normalmente `http://localhost:5173`. Para gerar a versão de produção, execute `npm run build`.
-
-## Roteiro da atividade
-
-1. **Contador.** Use os botões de aumentar, diminuir e zerar. O valor é mantido por `useState` e aparece atualizado após a renderização.
-2. **Carrinho.** Adicione produtos pelo catálogo e veja o botão mudar para **Adicionado**. Use os controles do carrinho para ajustar as quantidades ou retirar um produto. O total é recalculado a partir dos itens e exibido em reais.
-3. **Checkout.** Clique em **Finalizar pedido** com o nome em branco para ver a borda vermelha e a mensagem de erro. Um nome com apenas espaços também é inválido. Informe um nome e mantenha pelo menos um item no carrinho para confirmar o pedido simulado.
-
 ## Reflexão
 
 ### Por que não devemos mutar o estado diretamente e qual a importância do spread operator no React?
