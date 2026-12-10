@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans Variable', sans-serif;
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --color-paper: #f8f7f2;
+  --color-ink: #202a22;
+  --color-muted: #59665c;
+  --color-line: #dcded4;
+  --color-pine: #253e31;
+  --color-leaf: #deead9;
+}
+
+@layer base {
+  body {
+    @apply bg-paper text-ink antialiased;
+  }
+
+  button, a, input {
+    @apply focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-pine;
+  }
+
+  button:enabled {
+    @apply cursor-pointer;
+  }
+}
